@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 440
 slug  : marvel-super-heroes
 seal  : 5f56d30e985c203e691e2cb6eb8f9cf7b91dce68eaf852313ed678be589fab91
-prev  : edf9fa0297ca64ee3f6b214744e6c2fabe34f5bf1c0280ad5ce18925bbc7fb43
-link  : f383c5ec536afb948f12e8ada18246106c17172bcacfcb3dc2ff221780869b6b
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : f6685a455beb3055b2ea585a965abcc4af5ea864137855ffae5a5c002681a288
+link  : ec6f0a5d3e3668ae3affe94961dc7d0330342b09934d235ea961b59a444f206a
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
